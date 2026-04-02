@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hossam Emad Eldin Roshdy | Backend .NET Developer</title>
+    <meta name="description" content="Portfolio of Hossam Emad Eldin Roshdy, a skilled Backend .NET Developer specializing in ASP.NET Core, APIs, and database architecture.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span>Hossam</span>.dev</a>
+            
+            <div class="nav-menu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button aria-label="Toggle Theme" id="theme-toggle" class="theme-toggle">
+                    <i class="fa-solid fa-sun" id="theme-icon"></i>
+                </button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Mobile Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#skills" class="mobile-link">Skills</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#education" class="mobile-link">Education</a>
+            <a href="#services" class="mobile-link">Services</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content animate-on-scroll fade-in-up">
+            <div class="hero-badge">Available for opportunities</div>
+            <h1 class="hero-title">
+                Hi, I'm <span class="text-gradient">Hossam Emad Eldin Roshdy</span>
+            </h1>
+            <h2 class="hero-subtitle">Backend .NET Developer</h2>
+            <p class="hero-intro">
+                I am a dedicated Backend .NET Developer and computer science student, passionate about building robust, scalable backend systems. I thrive on translating real-world problems into efficient APIs and database architectures using ASP.NET Core.
+            </p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+            <div class="hero-socials">
+                <a href="https://github.com/hosamemad111" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/hosam-emad-eldin" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="mailto:hossam.emad112233@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#about"><i class="fa-solid fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container section-container">
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>About Me</h2>
+                <div class="header-line"></div>
+            </div>
+            <div class="about-content animate-on-scroll fade-in-up delay-1">
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <div class="image-decoration"></div>
+                </div>
+                <div class="about-text">
+                    <p>
+                        As a third-year student with a strong focus on backend development, I am deeply passionate about engineering real-world applications from the ground up. My expertise centers around <strong>ASP.NET Core</strong>, <strong>Web APIs</strong>, and comprehensive database design. 
+                    </p>
+                    <p>
+                        I enjoy uncovering the complex mechanics behind seamless digital experiences and continuously expanding my technical capabilities through practical, hands-on projects. Dedicated to mastering clean code and software architecture, I approach every project with a problem-solving mindset.
+                    </p>
+                    <p>
+                        Currently, I am looking for an internship or entry-level opportunity where I can gain practical industry experience, rapidly grow my skills, and contribute meaningful value to real projects and teams.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fa-solid fa-code"></i>
+                            <span>Clean Code</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-database"></i>
+                            <span>Scalable Design</span>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <span>Continuous Learner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>Technical Skills</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-card animate-on-scroll fade-in-up">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Programming</h3>
+                    <ul class="skill-list">
+                        <li><span>C#</span></li>
+                        <li><span>SQL</span></li>
+                        <li><span>JavaScript (Basic)</span></li>
+                    </ul>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="skill-card animate-on-scroll fade-in-up delay-1">
+                    <div class="skill-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Backend & Frameworks</h3>
+                    <ul class="skill-list">
+                        <li><span>ASP.NET Core</span></li>
+                        <li><span>Web API</span></li>
+                        <li><span>Entity Framework Core</span></li>
+                    </ul>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="skill-card animate-on-scroll fade-in-up delay-2">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Databases</h3>
+                    <ul class="skill-list">
+                        <li><span>SQL Server</span></li>
+                        <li><span>Relational Modeling</span></li>
+                        <li><span>T-SQL</span></li>
+                    </ul>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="skill-card animate-on-scroll fade-in-up">
+                    <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+                    <h3>Tools</h3>
+                    <ul class="skill-list">
+                        <li><span>Git & GitHub</span></li>
+                        <li><span>Postman</span></li>
+                        <li><span>Swagger</span></li>
+                        <li><span>Visual Studio</span></li>
+                    </ul>
+                </div>
+                <!-- Skill Card 5 -->
+                <div class="skill-card animate-on-scroll fade-in-up delay-1">
+                    <div class="skill-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                    <h3>Core Concepts</h3>
+                    <ul class="skill-list">
+                        <li><span>Object-Oriented Programming (OOP)</span></li>
+                        <li><span>RESTful APIs</span></li>
+                        <li><span>MVC Architecture</span></li>
+                        <li><span>Clean Code Basics</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>Featured Projects</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card animate-on-scroll fade-in-up">
+                    <div class="project-body">
+                        <div class="project-header">
+                            <i class="fa-solid fa-store project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">E-Commerce API System</h3>
+                        <p class="project-desc">A robust backend architecture managing core operations for an online digital storefront.</p>
+                        
+                        <div class="project-details">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>User registration & login</li>
+                                <li>Product management (CRUD operations)</li>
+                                <li>Shopping cart functionality</li>
+                                <li>Order creation and management</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-highlights">
+                            <h4>What I Learned</h4>
+                            <p>Building secure RESTful APIs, structuring relational databases, and architecting scalable backend solutions.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>ASP.NET Core</span>
+                            <span>EF Core</span>
+                            <span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card animate-on-scroll fade-in-up delay-1">
+                    <div class="project-body">
+                        <div class="project-header">
+                            <i class="fa-solid fa-users-gear project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Marketplace System</h3>
+                        <p class="project-desc">A backend system simulating a multi-vendor marketplace handling diverse user interactions and permissions.</p>
+                        
+                        <div class="project-details">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Role-based access (Admin, Vendor, Customer)</li>
+                                <li>Product approval workflow</li>
+                                <li>Vendor product management</li>
+                                <li>Basic order system</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-highlights">
+                            <h4>What I Learned</h4>
+                            <p>Mastered complex role-based authorization, implemented sophisticated business logic, and designed for system scalability.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>ASP.NET Core</span>
+                            <span>EF Core</span>
+                            <span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card animate-on-scroll fade-in-up delay-2">
+                    <div class="project-body">
+                        <div class="project-header">
+                            <i class="fa-solid fa-calendar-check project-icon"></i>
+                            <div class="project-links">
+                                <a href="#" class="project-link" aria-label="GitHub Repo"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <h3 class="project-title">Booking System API</h3>
+                        <p class="project-desc">A reliable backend scheduling engine for managing critical interactions and appointments.</p>
+                        
+                        <div class="project-details">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Secure user authentication</li>
+                                <li>Booking creation and management</li>
+                                <li>Time slot validation</li>
+                                <li>Preventing double bookings</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="project-highlights">
+                            <h4>What I Learned</h4>
+                            <p>Handling real-world computational logic (time scheduling constraints), data validation, and enforcing API best practices.</p>
+                        </div>
+                        
+                        <div class="project-tech">
+                            <span>ASP.NET Web API</span>
+                            <span>SQL Server</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Learning Journey Section -->
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>Education & Professional Development</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="timeline animate-on-scroll fade-in-up delay-1">
+                <!-- Formal Education -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <div class="timeline-content">
+                        <h3>University Education</h3>
+                        <div class="timeline-date">Present</div>
+                        <p>Currently in my <strong>Third Year</strong>, building strong foundational knowledge in Computer Science and related methodologies, preparing to translate academic theory into enterprise solutions.</p>
+                    </div>
+                </div>
+                
+                <!-- Continuous Learning -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+                    <div class="timeline-content">
+                        <h3>Learning Journey</h3>
+                        <div class="timeline-date">Continuous</div>
+                        <p>Actively broadening my expertise within the <strong>ASP.NET Core</strong> ecosystem. I focus strictly on experiential learning by building complex real-world projects and following modern architectural patterns.</p>
+                    </div>
+                </div>
+
+                <!-- Professional Strengths -->
+                <div class="timeline-item">
+                    <div class="timeline-icon"><i class="fa-solid fa-dumbbell"></i></div>
+                    <div class="timeline-content">
+                        <h3>Core Strengths</h3>
+                        <div class="timeline-date">Professional</div>
+                        <p>Equipped with a solid problem-solving mindset, analytical thinking, and consistent self-development habits. Capable of working independently to navigate complex codebases and adapting effectively within a modern team environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>Professional Services</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll fade-in-up">
+                    <i class="fa-solid fa-server service-icon"></i>
+                    <h3>Backend Web API Development</h3>
+                    <p>Crafting secure, high-performance RESTful APIs tailored to power complex and scalable modern web client applications.</p>
+                </div>
+                <div class="service-card animate-on-scroll fade-in-up delay-1">
+                    <i class="fa-solid fa-diagram-project service-icon"></i>
+                    <h3>Database Design</h3>
+                    <p>Designing optimized relational schemas, ensuring data integrity, relationship precision, and query performance using SQL Server.</p>
+                </div>
+                <div class="service-card animate-on-scroll fade-in-up delay-2">
+                    <i class="fa-solid fa-plug service-icon"></i>
+                    <h3>API Integration</h3>
+                    <p>Building seamless connections between core application logic, third-party services, and diverse functional environments.</p>
+                </div>
+                <div class="service-card animate-on-scroll fade-in-up delay-3">
+                    <i class="fa-brands fa-microsoft service-icon"></i>
+                    <h3>ASP.NET Core Development</h3>
+                    <p>Developing fully functioning, robust backend system architectures leveraging the extensive features of the .NET ecosystem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective & Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            
+            <!-- Career Objective prominent featured area -->
+            <div class="objective-banner animate-on-scroll fade-in-up">
+                <h3><i class="fa-solid fa-bullseye"></i> Career Objective</h3>
+                <p>
+                    Actively seeking an internship or junior backend developer role to apply my foundational skills in .NET technologies, gain hands-on industry experience, and meaningfully contribute to modern software solutions while accelerating my professional technical growth.
+                </p>
+            </div>
+
+            <div class="section-header animate-on-scroll fade-in-up">
+                <h2>Get In Touch</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="contact-wrapper">
+                <div class="contact-info animate-on-scroll fade-in-up">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out to me for opportunities, collaborations, or just a quick chat about technology!</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="contact-text">
+                                <span>Location</span>
+                                <p>Cairo, Egypt</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <span>Email</span>
+                                <a href="mailto:hossam.emad112233@gmail.com">hossam.emad112233@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="contact-text">
+                                <span>Phone</span>
+                                <a href="tel:01002292383">01002292383</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/hosamemad111" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/hosam-emad-eldin" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-container animate-on-scroll fade-in-up delay-1">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="Opportunity inquiry" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Hello Hossam..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            Send Message <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <a href="#home"><span>Hossam</span>.dev</a>
+            </div>
+            <p>&copy; 2024 Hossam Emad Eldin Roshdy. All rights reserved.</p>
+            <a href="#home" class="scroll-top-btn" aria-label="Scroll to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
